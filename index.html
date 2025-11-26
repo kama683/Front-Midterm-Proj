@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Online Courses</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-book-open" style="color:#0056D2;"></i> LearnHub
+            </a>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search for courses...">
+            </div>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <nav class="nav-links">
+                <span class="nav-item">Catalog</span>
+                <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="icon-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="#" class="btn btn-outline">Login</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>Learn Without Limits</h1>
+            <p>Start, switch, or advance your career with thousands of courses.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="What do you want to learn?">
+                <button class="btn btn-primary">Search</button>
+            </div>
+            <div style="margin-top: 20px;">
+                <a href="category.html" class="btn btn-orange">Browse Courses</a>
+                <button class="btn btn-outline" style="background: white;">Become an Instructor</button>
+            </div>
+        </div>
+    </section>
+    <section class="categories-section container">
+        <div class="section-header">
+            <h2>Explore Categories</h2>
+            <a href="category.html" style="color: var(--primary-blue); font-weight: 600;">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="cat-grid">
+            <a href="category.html?filter=Web Development" class="cat-card" data-category="Web Development">
+                <div class="cat-icon"><i class="fas fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p style="font-size: 13px; color: var(--text-gray);">245 courses</p>
+            </a>
+            <a href="category.html?filter=Business" class="cat-card" data-category="Business">
+                <div class="cat-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Business</h3>
+                <p style="font-size: 13px; color: var(--text-gray);">189 courses</p>
+            </a>
+            <a href="category.html?filter=Design" class="cat-card" data-category="Design">
+                <div class="cat-icon"><i class="fas fa-palette"></i></div>
+                <h3>Design</h3>
+                <p style="font-size: 13px; color: var(--text-gray);">167 courses</p>
+            </a>
+            <a href="category.html?filter=Photography" class="cat-card" data-category="Photography">
+                <div class="cat-icon"><i class="fas fa-camera"></i></div>
+                <h3>Photography</h3>
+                <p style="font-size: 13px; color: var(--text-gray);">76 courses</p>
+            </a>
+        </div>
+    </section>
+    <section class="container" style="margin-bottom: 60px;">
+        <h2>Featured Courses</h2>
+        <p style="color: var(--text-gray); margin-bottom: 20px;">Hand-picked courses by our experts</p>
+        <div class="featured-grid">
+            <p>Loading courses...</p>
+        </div>
+    </section>
+   <section class="why-choose-section">
+        <div class="container">
+            <h2>Why Choose LearnHub?</h2>
+            <p>Join millions of learners achieving their goals</p>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="icon-circle"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of real-world experience.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon-circle"><i class="far fa-clock"></i></div>
+                    <h3>Learn at Your Pace</h3>
+                    <p>Lifetime access to course materials. Learn on your own schedule.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon-circle"><i class="fas fa-certificate"></i></div>
+                    <h3>Certificates</h3>
+                    <p>Earn recognized certificates to showcase your achievements.</p>
+                </div>
+                <div class="why-item">
+                    <div class="icon-circle"><i class="fas fa-chart-line"></i></div>
+                    <h3>Career Growth</h3>
+                    <p>Advance your career with in-demand skills and knowledge.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="background: #0056D2; color: white; padding: 60px 0; text-align: center; margin-top: 40px;">
+        <div class="container">
+            <h2 style="font-size: 32px; margin-bottom: 15px;">Ready to Start Learning?</h2>
+            <p style="margin-bottom: 30px; opacity: 0.9;">Join over 1 million students already learning on LearnHub</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <a href="#" class="btn btn-orange">Get Started Now</a>
+                <button class="btn btn-outline" style="border-color: white; color: white;">Learn More</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo" style="color: white; margin-bottom: 15px;">
+                    <i class="fas fa-book-open"></i> LearnHub
+                </div>
+                <p style="font-size: 14px; color: #D1D7DC;">Empowering learners worldwide with high-quality online courses taught by industry experts.</p>
+                <div style="margin-top: 20px; display: flex; gap: 15px;">
+                    <i class="fab fa-facebook fa-lg" style="cursor: pointer;"></i>
+                    <i class="fab fa-twitter fa-lg" style="cursor: pointer;"></i>
+                    <i class="fab fa-instagram fa-lg" style="cursor: pointer;"></i>
+                    <i class="fab fa-linkedin fa-lg" style="cursor: pointer;"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Courses</h4>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Business</li>
+                    <li>Design</li>
+                    <li>Marketing</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li>About Us</li>
+                    <li>Become an Instructor</li>
+                    <li>Careers</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li>Help Center</li>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                    <li>Cookie Policy</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container" style="text-align: center; font-size: 12px; margin-top: 40px; color: #6A6F73; padding-top: 20px; border-top: 1px solid #3e4143;">
+            © 2025 LearnHub. All rights reserved.
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business Strategy - LearnHub</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/course.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-container">
+        <a href="index.html" class="logo"
+          ><i class="fas fa-book-open" style="color: #0056d2"></i> LearnHub</a
+        >
+        <div class="search-bar">
+          <i class="fas fa-search"></i
+          ><input type="text" placeholder="Search..." />
+        </div>
+        <nav class="nav-links">
+          <span class="nav-item">Catalog</span>
+          <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+          <a href="cart.html" class="icon-btn">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </a>
+          <a href="#" class="btn btn-outline">Login</a>
+          <a href="#" class="btn btn-primary">Sign Up</a>
+        </nav>
+      </div>
+    </header>
+    <div class="course-hero">
+      <div class="container" style="position: relative">
+        <div class="hero-content">
+          <div style="margin-bottom: 40px">
+            <h2 style="margin-bottom: 15px; font-size: 24px">Requirements</h2>
+            <ul
+              id="requirements-list"
+              style="
+                list-style: disc;
+                padding-left: 20px;
+                line-height: 1.6;
+                color: var(--text-dark);
+              "
+            ></ul>
+          </div>
+          <div style="margin-bottom: 40px">
+            <h2 style="margin-bottom: 15px; font-size: 24px">
+              About This Course
+            </h2>
+            <p
+              id="course-description"
+              style="line-height: 1.6; margin-bottom: 15px"
+            ></p>
+            <p style="line-height: 1.6">
+              Whether you are a complete beginner or looking to scale an
+              existing business, this course provides practical, actionable
+              advice that you can implement immediately.
+            </p>
+          </div>
+          <h1 style="font-size: 32px; margin-bottom: 10px">
+            Business Strategy & Entrepreneurship
+          </h1>
+          <p style="font-size: 18px; margin: 10px 0; line-height: 1.4">
+            Learn how to build, launch, and scale a successful business from
+            industry experts.
+          </p>
+          <div class="hero-meta">
+            <div style="display: flex; align-items: center">
+              <span
+                style="
+                  background: #feca32;
+                  padding: 2px 5px;
+                  color: black;
+                  font-weight: 700;
+                  font-size: 12px;
+                  margin-right: 5px;
+                  border-radius: 2px;
+                "
+                >Bestseller</span
+              >
+              <span style="color: #f1c40f; font-weight: 700">4.9</span>
+              <i
+                class="fas fa-star"
+                style="color: #f1c40f; margin-left: 5px"
+              ></i>
+              <a
+                href="#"
+                style="
+                  color: #cec0fc;
+                  text-decoration: underline;
+                  margin-left: 5px;
+                "
+                >(1,876 reviews)</a
+              >
+            </div>
+            <div><i class="fas fa-user-friends"></i> 38,920 students</div>
+            <div><i class="far fa-clock"></i> 28 hours</div>
+            <div><i class="fas fa-film"></i> 98 lessons</div>
+          </div>
+          <div
+            style="margin-top: 15px; display: flex; gap: 15px; font-size: 14px"
+          >
+            <span><i class="fas fa-globe"></i> English</span>
+            <span><i class="fas fa-cc"></i> English [Auto]</span>
+          </div>
+        </div>
+        <div class="course-sidebar">
+          <div class="preview-img">
+            <i class="fas fa-play-circle play-btn"></i>
+            <div
+              style="
+                position: absolute;
+                bottom: 10px;
+                font-size: 14px;
+                font-weight: 600;
+              "
+            >
+              Preview this course
+            </div>
+          </div>
+          <div class="sidebar-content">
+            <div class="sidebar-price">
+              $79.99 <span class="sidebar-old">$149.99</span>
+            </div>
+            <button
+              class="btn btn-primary btn-enroll"
+              style="font-size: 16px; font-weight: 700"
+            >
+              Enroll Now
+            </button>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px">
+              <button class="btn btn-outline" style="flex: 1">
+                <i class="far fa-heart"></i> Save
+              </button>
+              <button class="btn btn-outline" style="flex: 1">
+                <i class="fas fa-share"></i> Share
+              </button>
+            </div>
+            <p class="guarantee">30-Day Money-Back Guarantee</p>
+            <p class="guarantee" style="margin-top: 5px">
+              <i class="fas fa-lock"></i> Full Lifetime Access
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container course-page-content-wrapper">
+      <div class="course-main-content">
+        <div class="learn-box">
+          <h2 style="margin-bottom: 20px; font-size: 24px">
+            What You'll Learn
+          </h2>
+          <div class="learn-grid">
+            <div class="learn-item">
+              <i class="fas fa-check"></i> Develop a winning business strategy
+            </div>
+            <div class="learn-item">
+              <i class="fas fa-check"></i> Create a comprehensive business plan
+            </div>
+            <div class="learn-item">
+              <i class="fas fa-check"></i> Master financial planning and
+              fundraising
+            </div>
+            <div class="learn-item">
+              <i class="fas fa-check"></i> Build and lead high-performing teams
+            </div>
+          </div>
+        </div>
+        <div style="margin-bottom: 40px">
+          <h2 style="margin-bottom: 20px; font-size: 24px">Course Content</h2>
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              font-size: 14px;
+              margin-bottom: 10px;
+              color: var(--text-gray);
+            "
+          >
+            <span>2 sections • 5 lectures • 1h 0m total length</span>
+            <span
+              style="
+                color: var(--primary-blue);
+                font-weight: 600;
+                cursor: pointer;
+              "
+              >Expand all sections</span
+            >
+          </div>
+          <div style="border: 1px solid #d1d7dc; border-radius: 4px">
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span>Business Fundamentals (2 lessons)</span>
+                <span><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="accordion-content">
+                <div class="lesson-row">
+                  <span
+                    ><i
+                      class="far fa-play-circle"
+                      style="margin-right: 8px"
+                    ></i>
+                    Welcome to the course</span
+                  >
+                  <span>02:30</span>
+                </div>
+                <div class="lesson-row">
+                  <span
+                    ><i
+                      class="far fa-play-circle"
+                      style="margin-right: 8px"
+                    ></i>
+                    The Entrepreneurial Mindset</span
+                  >
+                  <span>05:10</span>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span>Market Strategy (3 lessons)</span>
+                <span><i class="fas fa-chevron-down"></i></span>
+              </div>
+              <div class="accordion-content">
+                <div class="lesson-row">
+                  <span
+                    ><i
+                      class="fas fa-lock"
+                      style="margin-right: 8px; color: #6a6f73"
+                    ></i>
+                    Target Audience</span
+                  >
+                  <span>10:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-bottom: 40px">
+          <h2 style="margin-bottom: 15px; font-size: 24px">Requirements</h2>
+          <ul
+            style="
+              list-style: disc;
+              padding-left: 20px;
+              line-height: 1.6;
+              color: var(--text-dark);
+            "
+          >
+            <li>Basic understanding of business concepts</li>
+            <li>A business idea (optional but recommended)</li>
+            <li>Willingness to learn and apply new strategies</li>
+          </ul>
+        </div>
+        <div style="margin-bottom: 40px">
+          <h2 style="margin-bottom: 15px; font-size: 24px">
+            About This Course
+          </h2>
+          <p style="line-height: 1.6; margin-bottom: 15px">
+            This course covers everything you need to know about starting and
+            growing a business. From ideation to execution, marketing to
+            finance, you'll learn the strategies used by successful
+            entrepreneurs.
+          </p>
+          <p style="line-height: 1.6">
+            Whether you are a complete beginner or looking to scale an existing
+            business, this course provides practical, actionable advice that you
+            can implement immediately.
+          </p>
+        </div>
+        <div style="margin-bottom: 40px">
+          <h2 style="margin-bottom: 20px; font-size: 24px">Student Reviews</h2>
+          <div class="review-card">
+            <img
+              src="https://randomuser.me/api/portraits/men/32.jpg"
+              alt="User"
+              class="review-avatar"
+            />
+            <div class="review-info">
+              <h4>John Smith</h4>
+              <span class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </span>
+              <p class="review-text">
+                This course completely changed my career! The content is
+                well-structured, and the instructor explains everything clearly.
+                Highly recommended!
+              </p>
+            </div>
+            <span class="review-date">15.11.2025</span>
+          </div>
+          <div class="review-card">
+            <img
+              src="https://randomuser.me/api/portraits/women/44.jpg"
+              alt="User"
+              class="review-avatar"
+            />
+            <div class="review-info">
+              <h4>Lisa Anderson</h4>
+              <span class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star-half-alt"></i>
+              </span>
+              <p class="review-text">
+                Best investment I've made in my education. The projects are
+                real-world applicable and the support from the instructor is
+                amazing.
+              </p>
+            </div>
+            <span class="review-date">10.11.2025</span>
+          </div>
+          <div class="review-card">
+            <img
+              src="https://randomuser.me/api/portraits/men/4.jpg"
+              alt="User"
+              class="review-avatar"
+            />
+            <div class="review-info">
+              <h4>David Kim</h4>
+              <span class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="far fa-star"></i>
+              </span>
+              <p class="review-text">
+                Great course overall. Very comprehensive content. Would love to
+                see more advanced topics in future updates.
+              </p>
+            </div>
+            <span class="review-date">05.11.2025</span>
+          </div>
+          <button class="btn btn-outline" style="width: 100%; margin-top: 20px">
+            See All Reviews
+          </button>
+        </div>
+        <div style="margin-bottom: 40px">
+          <h2 style="margin-bottom: 20px; font-size: 24px">
+            Frequently Asked Questions
+          </h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-header">
+                <span>How long do I have access to the course?</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-content">
+                You have lifetime access! Once you enroll, you can come back at
+                any time.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-header">
+                <span>What if I am not satisfied with the course?</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-content">
+                We offer a 30-day money-back guarantee. No questions asked.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-header">
+                <span>Do I need prior experience?</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-content">
+                No, this course is designed for beginners to intermediate
+                learners.
+              </div>
+            </div>
+            <div class="faq-item">
+              <div class="faq-header">
+                <span>Will I receive a certificate?</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-content">
+                Yes, upon successful completion, you will receive a certificate
+                of completion.
+              </div>
+            </div>
+            <div class="faq-item" style="border-bottom: none">
+              <div class="faq-header">
+                <span>Can I download the course videos?</span>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-content">
+                Yes, the videos can be downloaded for offline viewing via our
+                mobile app.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="instructor-reviews-sidebar">
+        <div class="instructor-card">
+          <h3>Your Instructor</h3>
+          <img
+            src="https://randomuser.me/api/portraits/men/45.jpg"
+            alt="Instructor"
+            class="instructor-avatar"
+          />
+          <a
+            href="#"
+            style="
+              font-weight: 700;
+              color: var(--primary-blue);
+              font-size: 18px;
+              text-decoration: underline;
+            "
+            >Michael Chen</a
+          >
+          <span style="display: block; margin-top: 5px"
+            >Business Strategy Consultant</span
+          >
+          <p style="font-size: 13px; margin: 15px 0; line-height: 1.5">
+            MBA graduate helping entrepreneurs build and scale successful
+            businesses for over 10 years.
+          </p>
+          <div class="instructor-stats">
+            <div>
+              <strong>38,920</strong>
+              <span>Students</span>
+            </div>
+            <div>
+              <strong>8</strong>
+              <span>Courses</span>
+            </div>
+            <div>
+              <strong>4.9</strong>
+              <span>Rating</span>
+            </div>
+          </div>
+          <button
+            class="btn btn-outline"
+            style="margin-top: 20px; font-size: 14px"
+          >
+            View Profile
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="enrollModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2 style="margin-bottom: 20px">Secure Checkout</h2>
+        <div
+          style="
+            background: #f7f9fa;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+          "
+        >
+          <strong>Order Summary:</strong><br />
+          Business Strategy Course: $79.99
+        </div>
+        <form id="paymentForm" class="modal-form">
+          <label>Name on Card</label>
+          <input type="text" required placeholder="John Smith" />
+          <label>Card Number</label>
+          <input type="text" required placeholder="0000 0000 0000 0000" />
+          <div style="display: flex; gap: 10px">
+            <div>
+              <label>Expiry</label>
+              <input type="text" required placeholder="MM/YY" />
+            </div>
+            <div>
+              <label>CVC</label>
+              <input type="text" required placeholder="123" />
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="width: 100%; margin-top: 10px"
+          >
+            Complete Payment
+          </button>
+        </form>
+      </div>
+    </div>
+    <footer>
+      <div class="container" style="text-align: center; color: white">
+        © 2025 LearnHub.
+      </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/course.js"></script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Catalog - LearnHub</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/category.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-book-open" style="color:#0056D2;"></i> LearnHub</a>
+            <div class="search-bar"><i class="fas fa-search"></i><input type="text" placeholder="Search..."></div>
+            <nav class="nav-links">
+                <a href="#" class="btn btn-outline">Login</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </nav>
+        </div>
+    </header>
+    <div class="container">
+        <h1 style="margin-top: 40px;">Course Catalog</h1>
+        <p style="color: var(--text-gray);">Showing 4 of 4 courses</p>
+    </div>
+    <div class="container catalog-layout">
+        <aside class="filter-sidebar">
+            <div style="margin-bottom: 20px;">
+                <button class="btn btn-outline" style="width: 100%; font-size: 12px;">Clear All Filters</button>
+            </div>
+            <div class="filter-group">
+                <h3>Category</h3>
+                <label class="filter-option"><input type="checkbox"> Web Development</label>
+                <label class="filter-option"><input type="checkbox"> Business</label>
+                <label class="filter-option"><input type="checkbox"> Design</label>
+                <label class="filter-option"><input type="checkbox"> Marketing</label>
+            </div>
+            <div class="filter-group">
+                <h3>Level</h3>
+                <label class="filter-option"><input type="checkbox"> Beginner</label>
+                <label class="filter-option"><input type="checkbox"> Intermediate</label>
+                <label class="filter-option"><input type="checkbox"> Expert</label>
+            </div>
+            <div class="filter-group">
+                <h3>Price Range: <span id="priceDisplay">$200</span></h3>
+                <input type="range" id="priceRange" min="0" max="200" value="200">
+                <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--text-gray);">
+                    <span>$0</span>
+                    <span>$200</span>
+                </div>
+            </div>
+        </aside>
+        <main>
+            <div class="catalog-header">
+                <div>
+                    </div>
+            </div>
+            <div class="courses-grid">
+                <p>Loading...</p>
+            </div>
+        </main>
+    </div>
+    <footer>
+        <div class="container" style="text-align: center; color: white;">
+            © 2025 LearnHub.
+        </div>
+    </footer>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/category.js"></script>
+</body>
+</html>
